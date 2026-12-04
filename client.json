@@ -49,10 +49,10 @@
       "icon": "phone"
     }
   ],
-  "gallery": [ "/images/JosephChristianOraa1.jpg",
-    "/images/JosephChristianOraa2.jpg",
-    "/images/JosephChristianOraa3.jpg",
-    "/images/JosephChristianOraa4.jpg", 
+  "gallery": [ "/images/JosephChristianOraa3.jpg",
+    "/images/JosephChristianOraa4.jpg",
+    "/images/JosephChristianOraa1.jpg",
+    "/images/JosephChristianOraa2.jpg", 
     "/images/JosephChristianOraa5.JPG"
   ]
 }
