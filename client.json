@@ -1,0 +1,58 @@
+{
+  "name": "Joseph Christian DV Oraa",
+  "contactName": "Joseph Christian DV Oraa",
+  "role": "One Tap. Instant Connect.",
+  "bio": "CPA | AU Tax Accountant",
+  "avatar": "./images/JosephChristianOraa_Profile.jpg",
+  "phone": "+639694752667",
+  "phone2": "+63459235877",
+  "email": "",
+  "branding": {
+    "tagline": "",
+    "accent": "#D4D4D8",
+    "initials": "JO",
+    "verified": false
+  },
+  "quickActions": ["instagram", "telegram", "call", "sms", "share"],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "subtitle": "Joseph Christian Oraa",
+      "href": "https://www.linkedin.com/in/joseph-christian-oraa-64a6a8176?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "subtitle": "@jayceoraa20",
+      "href": "https://www.instagram.com/jayceoraa20?dmpr=dzR3ZjQ4OHdrMjY%3D&utm_source=qr",
+      "icon": "instagram"
+    },
+    {
+      "label": "Telegram",
+      "subtitle": "@jaycedevera",
+      "href": "https://t.me/jaycedevera",
+      "copy": "@jaycedevera",
+      "icon": "telegram"
+    },
+    {
+      "label": "Mobile / GCash",
+      "subtitle": "0969 475 2667",
+      "href": "tel:+639694752667",
+      "copy": "09694752667",
+      "icon": "phone"
+    },
+    {
+      "label": "Telephone",
+      "subtitle": "045 923 5877",
+      "href": "tel:+63459235877",
+      "copy": "0459235877",
+      "icon": "phone"
+    }
+  ],
+  "gallery": [ "/images/JosephChristianOraa1.jpg",
+    "/images/JosephChristianOraa2.jpg",
+    "/images/JosephChristianOraa3.jpg",
+    "/images/JosephChristianOraa4.jpg", 
+    "/images/JosephChristianOraa5.jpg"
+  ]
+}
